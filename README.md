@@ -139,7 +139,6 @@ izabelle@sistema:~$ ./aprender --sempre █
 - 🎤 Apresentação do **UpLearn** na Feira do Conhecimento 2026
 
 ---
-
 ## 📊 `> github_analytics`
 
 <div align="center">
@@ -151,46 +150,10 @@ izabelle@sistema:~$ ./aprender --sempre █
 
 <img src="https://streak-stats.demolab.com?user=IzaBelleximenes&theme=dark&hide_border=true&background=0d1117&ring=BEEF8D&fire=AFFDF0&currStreakLabel=AFFDF0&sideLabels=AFFDF0&currStreakNum=BEEF8D&sideNums=BEEF8D&dates=3A745D" alt="Streak" />
 
-<br/>
+<br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=IzaBelleximenes&bg_color=0d1117&color=BEEF8D&line=3A745D&point=AFFDF0&area=true&area_color=3A745D&hide_border=true" alt="Activity graph" />
-
-</div>
-
----
-## 🐍 `> contribuições`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/IzaBelleximenes/IzaBelleximenes/output/github-snake-dark.svg" width="100%" alt="Snake" />
+<img src="https://raw.githubusercontent.com/IzaBelleximenes/IzaBelleximenes/output/github-snake-dark.svg" width="100%" alt="Cobrinha comendo as contribuições" />
 
 </div>
 
 ---
-
-## 🌐 `> conectar`
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-BEEF8D?style=for-the-badge&logo=linkedin&logoColor=0d1117&labelColor=3A745D)](https://www.linkedin.com/in/izabelle-ximenes-689b22388/)
-[![GitHub](https://img.shields.io/badge/GitHub-AFFDF0?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=3A745D)](https://github.com/IzaBelleximenes)
-
-<!-- Para ativar o Instagram, troque seu_usuario e remova as marcas de comentário:
-[![Instagram](https://img.shields.io/badge/Instagram-BEEF8D?style=for-the-badge&logo=instagram&logoColor=0d1117&labelColor=3A745D)](https://instagram.com/seu_usuario)
--->
-
-<br/>
-
-Se você trabalha com segurança, quer trocar ideia sobre projetos ou tem dicas para quem está começando, me chama. 💚
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=2000&color=3A745D&center=true&vCenter=true&width=620&lines=%2F%2F+sistema+em+evolu%C3%A7%C3%A3o+constante;%2F%2F+tecnologia+segura%2C+acess%C3%ADvel+e+%C3%BAtil+para+as+pessoas" alt="Rodapé" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:BEEF8D,55:3A745D,100:0d1117&section=footer" width="100%" alt="" />
-
-</div>
