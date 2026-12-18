@@ -26,7 +26,6 @@
 Sempre gostei de entender **como as coisas funcionam por baixo**. Foi isso que me levou das exatas para a tecnologia: lógica, padrões e resolução de problemas.
 
 Sou estudante do **curso técnico em Desenvolvimento de Sistemas** (2025–2027) e foco em **cibersegurança defensiva**: entender como os sistemas falham para torná-los mais seguros. Também estudo back-end, automação e como aplicar IA nessas áreas, sempre conferindo o que ela responde.
-
 > *"Tecnologia segura, acessível e útil para as pessoas."*
 
 </td>
@@ -37,7 +36,6 @@ USUÁRIO ........ Izabelle Ximenes
 CURSO .......... Desenv. de Sistemas
 FOCO ........... Ciber defensiva
 STACK .......... Py · Java · JS · TS
-SÉRIE .......... Ciber do Zero
 CAUSA .......... Meninas na tecnologia
 STATUS ......... aprendendo, sempre
 ```
@@ -136,9 +134,9 @@ izabelle@sistema:~$ ./aprender --sempre █
 
 ## 🏅 `> conquistas`
 
-- 🏆 **Menção honrosa na OBT 2025**, com o AgroIA
-- 🎤 Apresentação do **EcoRota** no Siará Tech Summit
-- 🎓 Palestra **Conexão TI: Carreira & Futuro**
+- 🏆 **Menção honrosa na OBT 2026**, com o AgroIA
+- 🎤 Apresentação do **EcoRota** no Siará Tech Summit 2025
+- 🎤 Apresentação do **UpLearn** na Feira do Conhecimento 2026
 
 ---
 
@@ -160,17 +158,6 @@ izabelle@sistema:~$ ./aprender --sempre █
 </div>
 
 ---
-
-## 🏆 `> troféus`
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=IzaBelleximenes&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="Trophies" />
-
-</div>
-
----
-
 ## 🐍 `> contribuições`
 
 <div align="center">
