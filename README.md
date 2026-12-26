@@ -1,159 +1,68 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Izabelle Ximenes · sistema online" />
+### Olá, eu sou a Izabelle Ximenes! 👋
 
-<a href="https://github.com/IzaBelleximenes">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=BEEF8D&center=true&vCenter=true&width=760&height=40&lines=%3E+Estudante+de+Desenvolvimento+de+Sistemas;%3E+Ciberseguran%C3%A7a+defensiva+em+constru%C3%A7%C3%A3o;%3E+Back-end+%2B+automa%C3%A7%C3%A3o+%2B+IA+com+senso+cr%C3%ADtico;%3E+Entender+como+os+sistemas+falham+para+proteg%C3%AA-los" alt="Typing" />
-</a>
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Izabelle_Ximenes-BEEF8D?style=for-the-badge&logo=linkedin&logoColor=0d1117&labelColor=3A745D)](https://www.linkedin.com/in/izabelle-ximenes-689b22388/)
-![Local](https://img.shields.io/badge/CEARÁ-BRASIL-AFFDF0?style=for-the-badge&labelColor=0d1117)
-![Status](https://img.shields.io/badge/STATUS-ONLINE-BEEF8D?style=for-the-badge&labelColor=0d1117)
-![Foco](https://img.shields.io/badge/FOCO-BLUE_TEAM-AFFDF0?style=for-the-badge&labelColor=3A745D)
-
-</div>
-
----
-
-## 🧠 `> sobre_mim.exe`
-
-<table>
-<tr>
-<td width="62%" valign="top">
-
-Sempre gostei de entender **como as coisas funcionam por baixo**. Foi isso que me levou das exatas para a tecnologia: lógica, padrões e resolução de problemas.
-
-Sou estudante do **curso técnico em Desenvolvimento de Sistemas** (2025–2027) e foco em **cibersegurança defensiva**: entender como os sistemas falham para torná-los mais seguros. Também estudo back-end, automação e como aplicar IA nessas áreas, sempre conferindo o que ela responde.
-> *"Tecnologia segura, acessível e útil para as pessoas."*
-
-</td>
-<td width="38%" valign="top">
-
-```text
-USUÁRIO ........ Izabelle Ximenes
-CURSO .......... Desenv. de Sistemas
-FOCO ........... Ciber defensiva
-STACK .......... Py · Java · JS · TS
-CAUSA .......... Meninas na tecnologia
-STATUS ......... aprendendo, sempre
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## ⚙️ `> carregando_tech_stack`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,nodejs,git,github,linux,docker,vscode,figma&theme=dark" alt="Tech stack" />
-
-</div>
-
----
-
-## 🧰 `> ferramentas_em_uso`
-
-<div align="center">
-
-![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=AFFDF0)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=BEEF8D)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=AFFDF0)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=BEEF8D)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=AFFDF0)
-![Figma](https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=BEEF8D)
-![Groq](https://img.shields.io/badge/Groq_API-0d1117?style=for-the-badge&logoColor=AFFDF0)
-![pytest](https://img.shields.io/badge/pytest-0d1117?style=for-the-badge&logo=pytest&logoColor=BEEF8D)
-
-</div>
-
----
-
-## 🚀 `> projetos --listar`
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/IzaBelleximenes/Bolivar">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=IzaBelleximenes&repo=Bolivar&theme=dark&bg_color=0d1117&title_color=BEEF8D&text_color=AFFDF0&icon_color=3A745D&border_color=3A745D" alt="Bolívar" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/IzaBelleximenes/Agro_Genius">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=IzaBelleximenes&repo=Agro_Genius&theme=dark&bg_color=0d1117&title_color=BEEF8D&text_color=AFFDF0&icon_color=3A745D&border_color=3A745D" alt="AgroIA" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/IzaBelleximenes/UpLearn">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=IzaBelleximenes&repo=UpLearn&theme=dark&bg_color=0d1117&title_color=BEEF8D&text_color=AFFDF0&icon_color=3A745D&border_color=3A745D" alt="UpLearn" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/IzaBelleximenes/Efect_Matilda">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=IzaBelleximenes&repo=Efect_Matilda&theme=dark&bg_color=0d1117&title_color=BEEF8D&text_color=AFFDF0&icon_color=3A745D&border_color=3A745D" alt="Efeito Matilda" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-| 🛰️ Módulo | 📄 O que faz |
-|:--|:--|
-| 🔎 **Bolívar** | Triagem defensiva de logs SSH. Regras fixas detectam os ataques e a IA é opcional: só explica o alerta. Com IA, IPs e usuários viram apelidos antes do envio. |
-| 🌾 **AgroIA** | Plataforma web e via WhatsApp com IA para apoiar agricultores. 🏅 **Menção honrosa na OBT 2025.** |
-| 📚 **UpLearn** | Plataforma de IA adaptativa para educação inclusiva. |
-| 💜 **Efeito Matilda** | Ciência e tecnologia para meninas. |
-
----
-
-## 🎯 `> objetivos_atuais`
-
-```bash
-izabelle@sistema:~$ cat objetivos_atuais.txt
-
-[>>] Em andamento
-     ├── Linux e redes de computadores .......... estudando
-     ├── Python para automação de segurança ..... estudando
-     ├── Análise de logs e detecção de ataques .. praticando
-     └── Série "Ciber do Zero" .................. produzindo
-
-[..] Próximos
-     ├── Fundamentos de nuvem (AWS)
-     ├── Certificações de redes e Linux
-     └── Portfólio de cibersegurança completo
-
-izabelle@sistema:~$ ./aprender --sempre █
-```
-
----
-
-## 🏅 `> conquistas`
-
-- 🏆 **Menção honrosa na OBT 2026**, com o AgroIA
-- 🎤 Apresentação do **EcoRota** no Siará Tech Summit 2025
-- 🎤 Apresentação do **UpLearn** na Feira do Conhecimento 2026
-
----
-## 📊 `> github_analytics`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=IzaBelleximenes&show_icons=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=BEEF8D&text_color=AFFDF0&icon_color=3A745D" alt="Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IzaBelleximenes&layout=compact&hide_border=true&theme=dark&bg_color=0d1117&title_color=BEEF8D&text_color=AFFDF0" alt="Top languages" />
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/izabelle-ximenes-689b22388/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IzaBelleximenes)
+<!-- Para ativar o Gmail, troque seu_email e remova as marcas de comentário:
+[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu_email@gmail.com)
+-->
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=IzaBelleximenes&theme=dark&hide_border=true&background=0d1117&ring=BEEF8D&fire=AFFDF0&currStreakLabel=AFFDF0&sideLabels=AFFDF0&currStreakNum=BEEF8D&sideNums=BEEF8D&dates=3A745D" alt="Streak" />
+Estudante de Desenvolvimento de Sistemas com foco em **Full-Stack**, **Java**, **Typescript** ,**JavaScript** e **IA**.
 
-<br/><br/>
+<br/>
 
-<img src="https://raw.githubusercontent.com/IzaBelleximenes/IzaBelleximenes/output/github-snake-dark.svg" width="100%" alt="Cobrinha comendo as contribuições" />
+<img src="./tux-moldura.png" width="320" alt="Tux, o pinguim do Linux, programando" />
+
+<br/>
+
+### Stacks:
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,java,nodejs,python,mysql,postgres,mongodb,git,github,docker,linux,vscode,figma&perline=9" alt="Stacks" />
 
 </div>
 
 ---
+
+## Sobre mim
+
+Sempre gostei de entender como as coisas funcionam por baixo, e foi isso que me levou das exatas para a tecnologia: lógica, padrões e resolução de problemas.
+
+Faço o curso técnico em Desenvolvimento de Sistemas (2025–2027) e estudo desenvolvimento web do front-end ao back-end. Uso IA como apoio nos projetos, sempre conferindo o que ela responde. Acredito em tecnologia acessível e útil para as pessoas.
+
+---
+
+## Projetos
+
+| Projeto | O que é | Stack |
+|:--|:--|:--|
+| [**AgroIA**](https://github.com/IzaBelleximenes/Agro_Genius) | Plataforma web e via WhatsApp com IA para apoiar agricultores. 🏅 Menção honrosa na OBT. | HTML, JavaScript |
+| [**UpLearn**](https://github.com/IzaBelleximenes/UpLearn) | Plataforma de IA adaptativa para educação inclusiva. | JavaScript |
+| [**ConnectUs API**](https://github.com/IzaBelleximenes/ConnectUs-API) | API em JavaScript. | JavaScript |
+| [**Efeito Matilda**](https://github.com/IzaBelleximenes/Efect_Matilda) | Ciência e tecnologia para meninas. | JavaScript |
+| [**Guardião do Clima**](https://github.com/IzaBelleximenes/Guadiao_do_Clima) | Jogo sobre o clima. | JavaScript |
+| [**Bolívar**](https://github.com/IzaBelleximenes/Bolivar) | Ferramenta de linha de comando em Python para analisar logs, com testes e documentação. | Python |
+
+---
+
+## Estudando agora
+
+- Back-end com Java, JavaScript, TypeScript e Python
+- Front-end com React
+- Automação de sistemas
+- IA aplicada ao desenvolvimento
+
+---
+
+<div align="center">
+
+**Obrigada por passar por aqui!**
+
+![Local](https://img.shields.io/badge/CEARÁ-BRASIL-3A745D?style=for-the-badge)
+![Sempre aprendendo](https://img.shields.io/badge/SEMPRE-APRENDENDO-BEEF8D?style=for-the-badge&labelColor=3A745D)
+
+[![LinkedIn](https://img.shields.io/badge/Vamos_conversar%3F-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/izabelle-ximenes-689b22388/)
+
+</div>
